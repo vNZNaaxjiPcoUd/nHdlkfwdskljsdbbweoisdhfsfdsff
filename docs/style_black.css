@@ -1,4 +1,12 @@
 /* ==========================================================================
+   0. 全域變數 (Global Variables)
+   ========================================================================== */
+:root {
+  /* 全站統一字重：只需改這一行（例如 300 細體 / 400 標準 / 500 中等） */
+  --font-weight-global: 300;
+}
+
+/* ==========================================================================
    1. 全局與基底樣式 (Base Styles)
    ========================================================================== */
 html,
@@ -10,8 +18,23 @@ body {
   overflow: hidden; /* 鎖定全域，由內層容器處理區域滾動 */
   font-family: Arial, sans-serif;
   background-color: #f4f4f9;
-  font-size: 100%;
+  font-weight: var(--font-weight-global);
   touch-action: manipulation;
+}
+
+html {
+  font-size: 100%; /* 基準值，由第 9 區 @media 依螢幕寬度縮放 */
+}
+
+body {
+  font-size: 1rem;
+}
+
+/* 強制所有元素（含 h1~h6、b、strong、th、button、input）繼承全域字重 */
+*,
+*::before,
+*::after {
+  font-weight: inherit;
 }
 
 button {
@@ -46,8 +69,7 @@ button {
   width: 100%;
   padding: 0 0.6rem env(safe-area-inset-bottom) 0.6rem;
   text-align: center;
-  font-size: 0.6rem;
-  font-weight: bold;
+  font-size: 0.65rem; /* 原 0.6rem + bold，改用字級微調 */
   background-color: #b9d68bfa;
   z-index: 1000;
   box-sizing: border-box;
@@ -132,6 +154,7 @@ button {
   border: 1px solid #cccccc;
   border-radius: 4px;
   box-sizing: border-box;
+  font-size: 1rem;
 }
 
 #TabA input[type="password"] {
@@ -200,6 +223,7 @@ button {
   box-sizing: border-box;
   resize: none;
   font-family: monospace;
+  font-size: 0.9rem;
 }
 
 /* ==========================================================================
@@ -269,7 +293,7 @@ button {
 .delete-sub-btn {
   margin-left: 2px;
   color: #999999;
-  font-weight: bold;
+  font-size: 0.8rem; /* 原 bold，改用字級強化刪除符號 */
   line-height: 1;
   padding: 0 2px;
 }
@@ -352,14 +376,13 @@ button {
   overflow-x: hidden;
   -webkit-overflow-scrolling: touch;
 
-  /*font-family: "Inter", -apple-systrem, BlinkMacSystremFont, "PingFang TC",
+  /*font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang TC",
     "Noto Sans TC", "Microsoft JhengHei", sans-serif;
   xxxfont-family: "Lora", "Merriweather", "Noto Serif TC", "Songti TC", "PMingLiU", serif;
   font-family: "Lora", "Noto Serif TC", "Songti TC", "Source Han Serif TC", "PMingLiU", serif;
-  font-family: "Geist", "Plus Jakarta Sans", -apple-systrem, BlinkMacSystremFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;*/
-  font-family: "Inter", systrem-ui, -apple-systrem, BlinkMacSystremFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-family: "Geist", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;*/
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
   font-size: 1rem;
-  font-weight: 200;
   line-height: 1.5rem;
   letter-spacing: 0.066rem;
   color: #cccccc;
@@ -376,14 +399,14 @@ button {
   display: inline-block;
   text-decoration: none;
   color: rgb(225, 225, 216);
-  font-weight: 200;
+  font-size: 1rem;
   transition: color 0.3s ease, transform 0.3s ease;
 }
 
 #mdShowArea a::first-letter {
-  font-weight: 300;
+  font-size: 1.0rem; /* 原 font-weight: 350，改用字級微幅強調首字 */
   letter-spacing: 0.02rem;
-  color: rgb(225, 225, 206);
+  color: rgb(255, 255, 222);
   transition: color 0.3s ease;
 }
 
@@ -417,67 +440,61 @@ button {
 
 #mdShowArea h1 {
   font-size: 2rem;
-  font-weight: 700;
   color: #2ecc71;
   letter-spacing: 0.05rem;
   margin: 1.8rem 0 0.2rem;
   border-bottom: 1px solid #4a90e2;
   padding-bottom: 0.26rem;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
-  line-height: 2.2rem; 
+  line-height: 2.2rem;
 }
 
 #mdShowArea h2 {
   font-size: 1.6rem;
-  font-weight: 500;
   color: #59d68d;
   letter-spacing: 0.03rem;
   margin: 1.5rem 0 0.2rem;
   padding-bottom: 0.1rem;
-  line-height: 2.2rem; 
+  line-height: 2.2rem;
 }
 
 #mdShowArea h3 {
   font-size: 1.4rem;
-  font-weight: 500;
   color: #74da9f;
   letter-spacing: 0.02rem;
   margin: 1.2rem 0 0.2rem;
   padding-bottom: 0.1rem;
-  line-height: 2.2rem; 
+  line-height: 2.2rem;
 }
 
 #mdShowArea h4 {
   font-size: 1.3rem;
-  font-weight: 400;
   color: #7cda74;
   letter-spacing: 0.01rem;
   margin: 1rem 0 0.2rem;
-  line-height: 2.2rem; 
+  line-height: 2.2rem;
 }
 
 #mdShowArea h5 {
   font-size: 1.2rem;
-  font-weight: 400;
   color: #a4da74;
   letter-spacing: 0.01rem;
   margin: 1rem 0 0.2rem;
-  line-height: 2.2rem; 
+  line-height: 2.2rem;
 }
 
 #mdShowArea h6 {
   font-size: 1.1rem;
-  font-weight: 400;
   color: #c1e790;
   letter-spacing: 0.01rem;
   margin: 1rem 0 0.2rem;
-  line-height: 2.2rem; 
+  line-height: 2.2rem;
 }
 
 #mdShowArea b,
 #mdShowArea strong,
 #mdShowArea i,
-#mdShowArea rem {
+#mdShowArea em {
   display: inline-block;
   color: #87ed87;
   transition: color 0.3s ease, transform 0.3s ease;
@@ -485,30 +502,31 @@ button {
 
 #mdShowArea b,
 #mdShowArea strong {
-  font-weight: 300;
+  font-size: 1.04rem; /* 改以略大字級強調重點（若不想影響行高可改回 1rem） */
 }
 
 #mdShowArea i,
-#mdShowArea rem {
+#mdShowArea em {
+  font-size: 1rem;
   font-style: italic;
 }
 
 #mdShowArea b i,
-#mdShowArea strong rem,
+#mdShowArea strong em,
 #mdShowArea i b,
-#mdShowArea rem strong {
+#mdShowArea em strong {
+  font-size: 1.04rem;
   font-style: italic;
-  font-weight: 300;
 }
 
 #mdShowArea b:hover,
 #mdShowArea strong:hover,
 #mdShowArea i:hover,
-#mdShowArea rem:hover,
+#mdShowArea em:hover,
 #mdShowArea b i:hover,
-#mdShowArea strong rem:hover,
+#mdShowArea strong em:hover,
 #mdShowArea i b:hover,
-#mdShowArea rem strong:hover {
+#mdShowArea em strong:hover {
   transform: scale(0.99);
   color: #8bfe7b;
 }
@@ -559,7 +577,11 @@ button {
 #mdShowArea th {
   background-color: #4a90e2;
   color: #ffffff;
-  font-weight: 500;
+  font-size: 1.05rem; /* 原 font-weight: 500，改用字級區分表頭 */
+}
+
+#mdShowArea td {
+  font-size: 1rem;
 }
 
 #mdShowArea tr:nth-child(even) {
@@ -610,11 +632,13 @@ button {
 #mdShowArea code {
   padding: 2px 4px;
   border-radius: 3px;
+  font-size: 0.95rem;
 }
 
 #mdShowArea pre code {
   padding: 0;
   background-color: transparent;
+  font-size: inherit; /* 繼承 pre 的 0.7rem，避免被行內 code 覆蓋 */
 }
 
 #mdShowArea footer {
@@ -737,7 +761,7 @@ button {
   align-items: center;
   user-select: none;
   box-sizing: border-box;
-  width:90%;
+  width: 90%;
 }
 
 .toc-button {
@@ -745,7 +769,7 @@ button {
   color: #2b3a2c;
   border: 1px solid #e6c5a5;
   border-radius: 3px;
-  font-weight: 600;
+  font-size: 0.72rem; /* 原 font-weight: 600，改用字級提升層級 */
   padding: 1px 4px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
   cursor: pointer;
@@ -821,8 +845,7 @@ button {
 .dialog-title {
   margin-top: 0;
   color: #a5d6a7;
-  font-size: 16px;
-  font-weight: bold;
+  font-size: 1.1rem; /* 原 16px + bold，改用 rem 並拉高層級 */
   margin-bottom: 5px;
 }
 
@@ -833,7 +856,7 @@ button {
   color: #ffffff;
   padding: 8px 12px;
   outline: none;
-  font-size: 16px;
+  font-size: 1rem; /* 原 16px */
   text-align: center;
   width: 80%;
 }
@@ -844,7 +867,7 @@ button {
   border: none;
   border-radius: 25px;
   padding: 0.1rem 24px;
-  font-weight: bold;
+  font-size: 0.8rem; /* 原 bold，改用字級凸顯主按鈕 */
   cursor: pointer;
   margin: 0 10px;
   box-shadow: 0 4px 0 #519657;
@@ -856,7 +879,7 @@ button {
   border: none;
   border-radius: 10px;
   padding: 0.1rem 10px;
-  font-weight: bold;
+  font-size: 0.72rem; /* 原 bold，改用字級區分次按鈕 */
   cursor: pointer;
   margin: 0 6px;
   box-shadow: 0 2px 0 #519657;
