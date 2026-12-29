@@ -399,14 +399,15 @@ button {
   display: inline-block;
   vertical-align: top; /* 避免窄螢幕真的需要換行時，前半段被往上頂開 */
   text-decoration: none;
-  color: rgb(225, 225, 216);
+  color: rgb(255, 255, 224);
   font-size: 1rem;
-  transition: color 0.3s ease, transform 0.3s ease;
+  transition: color 5s ease, transform 5s ease;
 }
 
 #mdShowArea a:hover {
-  color: #60ff66;
+  color:#e7fc45;
   transform: scale(0.98);
+  transition: color 1.2s ease, transform 1.5s ease;
 }
 
 #mdShowArea h1,
@@ -416,7 +417,7 @@ button {
 #mdShowArea h5,
 #mdShowArea h6 {
   /*xxxfont-family: "Montserrat", sans-serif;*/
-  transition: color 0.3s ease, transform 0.3s ease;
+  transition: color 3s ease, transform 3s ease;
 }
 
 #mdShowArea h1:hover,
@@ -426,6 +427,7 @@ button {
 #mdShowArea h5:hover,
 #mdShowArea h6:hover {
   transform: scale(0.99);
+  transition: color 1.6s ease, transform 1.6s ease;
 }
 
 #mdShowArea h1 {
@@ -519,6 +521,7 @@ button {
 #mdShowArea em strong:hover {
   transform: scale(0.99);
   color: #8bfe7b;
+  transition: color 1.6s ease, transform 1.6s ease;
 }
 
 #mdShowArea p {
@@ -545,6 +548,7 @@ button {
 #mdShowArea img:hover {
   transform: scale(0.99);
   box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+  transition: color 1.6s ease, transform 1.6s ease;
 }
 
 #mdShowArea table {
@@ -567,7 +571,8 @@ button {
 #mdShowArea th {
   background-color: #4a90e2;
   color: #ffffff;
-  font-size: 1.05rem; /* 原 font-weight: 500，改用字級區分表頭 */
+  font-size: 1.0rem; /* 原 font-weight: 500，改用字級區分表頭 */
+  transition: color 1.6s ease, transform 1.6s ease, background-color  1.6s ease;
 }
 
 #mdShowArea td {
@@ -576,10 +581,13 @@ button {
 
 #mdShowArea tr:nth-child(even) {
   background-color: #1a1a1a;
+  transition: color 1.6s ease, transform 1.6s ease, background-color  1.6s ease;
 }
 
 #mdShowArea tr:hover {
   background-color: #2a2a2a;
+  color:#e7fc45;
+  transition: color 1.6s ease, transform 1.6s ease, background-color  1.6s ease;
 }
 
 #mdShowArea ul,
