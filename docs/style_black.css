@@ -397,26 +397,16 @@ button {
 #mdShowArea a,
 #mdShowArea a:visited {
   display: inline-block;
+  vertical-align: top; /* 避免窄螢幕真的需要換行時，前半段被往上頂開 */
   text-decoration: none;
   color: rgb(225, 225, 216);
   font-size: 1rem;
   transition: color 0.3s ease, transform 0.3s ease;
 }
 
-#mdShowArea a::first-letter {
-  font-size: 1.0rem; /* 原 font-weight: 350，改用字級微幅強調首字 */
-  letter-spacing: 0.02rem;
-  color: rgb(255, 255, 222);
-  transition: color 0.3s ease;
-}
-
 #mdShowArea a:hover {
   color: #60ff66;
   transform: scale(0.98);
-}
-
-#mdShowArea a:hover::first-letter {
-  color: #60ff66;
 }
 
 #mdShowArea h1,
