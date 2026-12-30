@@ -429,25 +429,6 @@ button {
 }
 
 
-#mdShowArea h1,
-#mdShowArea h2,
-#mdShowArea h3,
-#mdShowArea h4,
-#mdShowArea h5,
-#mdShowArea h6 {
-  /*xxxfont-family: "Montserrat", sans-serif;*/
-  transition: color 5s ease, transform 3s ease;
-}
-
-#mdShowArea h1:hover,
-#mdShowArea h2:hover,
-#mdShowArea h3:hover,
-#mdShowArea h4:hover,
-#mdShowArea h5:hover,
-#mdShowArea h6:hover {
-  transform: scale(0.99);
-  transition: color 3s ease, transform 3s ease;
-}
 
 #mdShowArea h1 {
   font-size: 2rem;
@@ -502,6 +483,29 @@ button {
   line-height: 2.2rem;
 }
 
+
+#mdShowArea h1,
+#mdShowArea h2,
+#mdShowArea h3,
+#mdShowArea h4,
+#mdShowArea h5,
+#mdShowArea h6 {
+  /*xxxfont-family: "Montserrat", sans-serif;*/
+  transition: color 5s ease, transform 3s ease;
+}
+
+#mdShowArea h1:hover,
+#mdShowArea h2:hover,
+#mdShowArea h3:hover,
+#mdShowArea h4:hover,
+#mdShowArea h5:hover,
+#mdShowArea h6:hover {
+  transform: scale(0.99);
+  color:yellow;
+  transition: color 12s ease, transform 3s ease;
+}
+
+
 #mdShowArea b,
 #mdShowArea strong,
 #mdShowArea i,
@@ -512,7 +516,7 @@ button {
 
 #mdShowArea b,
 #mdShowArea strong {
-  font-size: 1.04rem; /* 改以略大字級強調重點（若不想影響行高可改回 1rem） */
+  font-size: 1rem;
 }
 
 #mdShowArea i,
@@ -525,7 +529,7 @@ button {
 #mdShowArea strong em,
 #mdShowArea i b,
 #mdShowArea em strong {
-  font-size: 1.04rem;
+  font-size: 1rem;
   font-style: italic;
 }
 
@@ -538,6 +542,7 @@ button {
 #mdShowArea i b,
 #mdShowArea em strong {
   transform: scale(1);
+  font-size: 1rem;
   transition: color 1.6s ease, transform 1.6s ease;
 }
 
@@ -549,7 +554,7 @@ button {
 #mdShowArea strong em:hover,
 #mdShowArea i b:hover,
 #mdShowArea em strong:hover {
-  transform: scale(1.03);
+  transform: scale(1.06);
   color: #8bfe7b;
   transition: color 1.6s ease, transform 1.6s ease;
 }
