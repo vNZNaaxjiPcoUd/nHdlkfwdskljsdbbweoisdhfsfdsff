@@ -553,8 +553,8 @@ button {
 #mdShowArea i b:hover,
 #mdShowArea em strong:hover {
   transform: scale(1.06);
-  color: #8bfe7b;
-  transition: color 1.6s ease, transform 1.6s ease;
+  color: #e7fc45;
+  transition: color 5s ease, transform 1.6s ease;
 }
 
 #mdShowArea p {
