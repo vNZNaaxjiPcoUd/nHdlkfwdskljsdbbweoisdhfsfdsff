@@ -401,7 +401,6 @@ button {
   text-decoration: none;
   color: rgb(255, 255, 224);
   transform: scale(1.00);
-  transition: color 3s ease, transform 1.5s ease;
 }
 
 
@@ -423,9 +422,8 @@ button {
 
 #mdShowArea a:hover {
   color: #e7fc45;
-  transition: color 3s ease;
   /* 拿掉 alternate，讓它固定順著 0% -> 25% -> 50% -> 75% -> 100% 循環 */
-  animation: pulse 3s infinite;
+  animation: pulse 5s infinite;
 }
 
 

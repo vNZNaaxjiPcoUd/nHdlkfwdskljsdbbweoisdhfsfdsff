@@ -1,7 +1,7 @@
 const CACHE_NAME_HEAD = 'yn';
 
 
-const CACHE_NAME = 'yn-v1798604677281'; 
+const CACHE_NAME = 'yn-v1798605226208'; 
 
 const urlsToCache = [
   './index.html',
