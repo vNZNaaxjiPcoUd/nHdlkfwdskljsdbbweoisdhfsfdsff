@@ -401,7 +401,7 @@ button {
   text-decoration: none;
   color: rgb(255, 255, 224);
   transform: scale(1.00);
-  transition: color 5s ease, transform 1.5s ease;
+  transition: color 3s ease, transform 1.5s ease;
 }
 
 
@@ -409,18 +409,15 @@ button {
 @keyframes pulse {
   0%, 100% {
     transform: scale(1);
+    color: rgb(255, 255, 224);
     /* 從 1 衝向 1.06 時：剛開始快，接近頂點變慢 (ease-out) */
     animation-timing-function: ease-out;
   }
-  25% {
-    transform: scale(0.8);
+  50%{
+    transform: scale(0.9);
+    color: #f6ff00;
     /* 從 1.06 往回縮時：剛開始慢，衝向 0.96 時變快 (ease-in-out) */
     animation-timing-function: ease-in-out;
-  }
-  75% {
-    transform: scale(1.05);
-    /* 從 0.96 回到 1 時：剛開始慢，接近 1 時加速滑過去 (ease-in) */
-    animation-timing-function: ease-in;
   }
 }
 
@@ -428,7 +425,7 @@ button {
   color: #e7fc45;
   transition: color 3s ease;
   /* 拿掉 alternate，讓它固定順著 0% -> 25% -> 50% -> 75% -> 100% 循環 */
-  animation: pulse 5s infinite;
+  animation: pulse 3s infinite;
 }
 
 
@@ -439,7 +436,7 @@ button {
 #mdShowArea h5,
 #mdShowArea h6 {
   /*xxxfont-family: "Montserrat", sans-serif;*/
-  transition: color 3s ease, transform 3s ease;
+  transition: color 5s ease, transform 3s ease;
 }
 
 #mdShowArea h1:hover,
@@ -449,7 +446,7 @@ button {
 #mdShowArea h5:hover,
 #mdShowArea h6:hover {
   transform: scale(0.99);
-  transition: color 1.6s ease, transform 1.6s ease;
+  transition: color 3s ease, transform 3s ease;
 }
 
 #mdShowArea h1 {
@@ -511,7 +508,6 @@ button {
 #mdShowArea em {
   display: inline-block;
   color: #87ed87;
-  transition: color 0.3s ease, transform 0.3s ease;
 }
 
 #mdShowArea b,
@@ -533,6 +529,18 @@ button {
   font-style: italic;
 }
 
+#mdShowArea b,
+#mdShowArea strong,
+#mdShowArea i,
+#mdShowArea em,
+#mdShowArea b i,
+#mdShowArea strong em,
+#mdShowArea i b,
+#mdShowArea em strong {
+  transform: scale(1);
+  transition: color 1.6s ease, transform 1.6s ease;
+}
+
 #mdShowArea b:hover,
 #mdShowArea strong:hover,
 #mdShowArea i:hover,
@@ -541,7 +549,7 @@ button {
 #mdShowArea strong em:hover,
 #mdShowArea i b:hover,
 #mdShowArea em strong:hover {
-  transform: scale(0.99);
+  transform: scale(1.03);
   color: #8bfe7b;
   transition: color 1.6s ease, transform 1.6s ease;
 }
@@ -587,7 +595,7 @@ button {
   border: 1px solid #333333;
   padding: 14px;
   text-align: left;
-  transition: background-color 0.3s ease;
+  transition: color 1.6s ease, transform 1.6s ease, background-color  1.6s ease;
 }
 
 #mdShowArea th {
@@ -608,7 +616,7 @@ button {
 
 #mdShowArea tr:hover {
   background-color: #2a2a2a;
-  color:#e7fc45;
+  color:#ffff2e;
   transition: color 1.6s ease, transform 1.6s ease, background-color  1.6s ease;
 }
 
